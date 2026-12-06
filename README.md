@@ -27,7 +27,7 @@ Aerospace • Mechanical Design • Embedded Prototyping • Self-Directed Resea
 # 🔥 About Me
 
 ```yaml
-Name: Suniya
+Name: Krishna Raj
 Role: Aerospace Aspirant | Mechanical Engineering Student
 Education:
   - B.Tech Mechanical Engineering, Lovely Professional University (1st year)
